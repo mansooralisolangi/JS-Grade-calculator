@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grade calculator</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="javascript.js"></script>
+  </head>
+  <body>
+    <h1>Grade calculator</h1>
+    <div class="form_container">
+      <div class="child_1">
+        <h2>Result</h2>
+
+        <h3 id="show_per">Percentage: 0%</h3>
+        <h3 id="grade">Grade: -</h3>
+        <h3 id="total">Total: 0</h3>
+        <h3 id="passs">Result: -</h3>
+      </div>
+      <div class="child_2">
+        <h2>Enter Here Subject Marks</h2>
+        <form>
+          <div class="form-row">
+            <label>Subject 1:</label>
+            <input
+              type="text"
+              id="sub_1"
+              placeholder="Enter Your subject  Marks"
+            />
+          </div>
+
+          <div class="form-row">
+            <label>Subject 2:</label>
+            <input
+              type="text"
+              id="sub_2"
+              placeholder="Enter Your subject  Marks"
+            />
+          </div>
+
+          <div class="form-row">
+            <label>Subject 3:</label>
+            <input
+              type="text"
+              id="sub_3"
+              placeholder="Enter Your subject Marks"
+            />
+            <button
+              type="button"
+              id="btn_back"
+              onclick="window.location.href='index.html'"
+            >
+              Back
+            </button>
+          </div>
+
+          <div class="form-row">
+            <label>Subject 4:</label>
+            <input
+              type="text"
+              id="sub_4"
+              placeholder="Enter Your subject Marks"
+            />
+
+            <button type="button" id="btn_submit" onclick="grade_cal()">
+              Show Result
+            </button>
+          </div>
+
+          <div class="form-row">
+            <label>Subject 5:</label>
+            <input
+              type="text"
+              id="sub_5"
+              placeholder="Enter Your subject  Marks"
+            />
+          </div>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
+
